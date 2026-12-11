@@ -36,7 +36,7 @@ Il convient bien aux enfants qui jouent déjà en club et qui veulent continuer 
 
 Ce n'est pas vraiment un ballon : c'est un disque entouré d'un boudin en mousse, avec un petit ventilateur qui le fait flotter juste au-dessus du sol, comme un aéroglisseur. Il glisse sur les sols lisses et ne quitte pas le sol, donc pas de tir dans les étagères. Certains modèles s'éclairent avec des LED.
 
-Il fonctionne avec des piles et il est conçu pour les sols lisses, comme le parquet ou le carrelage. Sur une moquette épaisse ou dehors, il glisse mal. C'est surtout un jouet, très apprécié des 3 à 8 ans.
+Il fonctionne avec des piles et il est conçu pour les sols lisses, comme le parquet ou le carrelage. Sur une moquette épaisse ou dehors, il glisse mal. C'est surtout un jouet, très apprécié des jeunes enfants, à partir de 3 ans.
 
 ## Comment choisir selon l'âge
 
@@ -68,7 +68,7 @@ Voici trois modèles réels, pour trois usages différents. Vérifiez l'âge con
 
 [[produit: Kipsta Ballground 500 ballon de foot en mousse taille 4 | Kipsta Ballground 500 ballon mousse | Un ballon en mousse avec vessie et valve, dont on règle le rebond en le gonflant plus ou moins. Un bon choix pour un enfant qui joue en club et veut un ballon proche d'un vrai, en salle comme dehors.]]
 
-[[produit: Hoverball ballon de foot LED (glisseur sur coussin d'air) | Hoverball ballon de foot LED | Un ballon glisseur qui flotte au ras du sol, entouré de mousse pour protéger les meubles, avec des lumières LED. Parfait pour les 3 à 8 ans sur parquet ou carrelage. Fonctionne avec 4 piles AA, souvent non fournies.]]
+[[produit: Hoverball ballon de foot LED (glisseur sur coussin d'air) | Hoverball ballon de foot LED | Un ballon glisseur qui flotte au ras du sol, entouré de mousse pour protéger les meubles, avec des lumières LED. Parfait pour les jeunes enfants, dès 3 ans, sur parquet ou carrelage. Fonctionne avec 4 piles AA, souvent non fournies.]]
 
 ## En résumé
 
