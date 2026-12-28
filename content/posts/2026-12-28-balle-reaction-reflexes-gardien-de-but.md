@@ -30,7 +30,7 @@ Les joueurs de champ peuvent aussi l'utiliser en échauffement pour réveiller l
 
 ### La petite balle à six faces
 
-C'est le modèle le plus répandu : une balle en caoutchouc de la taille d'une balle de tennis, faite de plusieurs bosses arrondies. Elle rebondit très fort et de façon très aléatoire, surtout sur un sol dur. Elle tient dans la main, se glisse dans le sac et s'utilise seul contre un mur. Elle convient bien pour travailler la vitesse pure des mains et du regard.
+C'est le modèle le plus répandu : une balle en caoutchouc à peu près de la taille d'une balle de tennis, faite de plusieurs bosses arrondies. Elle rebondit très fort et de façon très aléatoire, surtout sur un sol dur. Elle tient dans la main, se glisse dans le sac et s'utilise seul contre un mur. Elle convient bien pour travailler la vitesse pure des mains et du regard.
 
 ### La balle de réaction à saisir à deux
 
@@ -38,7 +38,7 @@ Certains modèles sont conçus pour être lancés par un partenaire, souvent ave
 
 ### Le ballon réflexe de gardien
 
-Plus gros, il se rapproche de la taille d'un ballon de foot, avec une surface en bosses qui provoque des rebonds irréguliers. L'intérêt : on travaille les réflexes avec les gants et les gestes réels du gardien, prise de balle, plongeon court, parade. Plusieurs marques spécialisées dans le gardien en proposent.
+Nettement plus gros que la petite balle, il se prend à deux mains, avec une surface en bosses qui provoque des rebonds irréguliers. L'intérêt : on travaille les réflexes avec les gants et les gestes réels du gardien, prise de balle, plongeon court, parade. Plusieurs marques spécialisées dans le gardien en proposent.
 
 ## Bien l'utiliser
 
@@ -63,7 +63,7 @@ Voici trois balles de réaction largement diffusées, chacune pour un profil.
 
 ### Pour débuter et s'entraîner seul
 
-[[produit: SKLZ Reaction Ball | SKLZ Reaction Ball | La balle de réaction classique : six faces, caoutchouc souple, de la taille d'une balle de tennis. Elle tient dans la poche du sac et suffit pour travailler seul contre un mur la vitesse des mains et la lecture du rebond.]]
+[[produit: SKLZ Reaction Ball | SKLZ Reaction Ball | La balle de réaction classique : six faces, caoutchouc souple, à peu près de la taille d'une balle de tennis. Elle tient dans la poche du sac et suffit pour travailler seul contre un mur la vitesse des mains et la lecture du rebond.]]
 
 ### Pour un enfant ou un jeune gardien
 
